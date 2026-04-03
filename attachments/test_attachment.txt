@@ -1,0 +1,2 @@
+This is a test attachment.
+Created automatically for the Playwright BDD test.
